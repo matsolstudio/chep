@@ -1,0 +1,9 @@
+id,city,status,qty,price
+1,Lima,paid,4,30
+2,Seoul,paid,3,70
+3,Rome,paid,7,40
+4,Seoul,refund,9,99
+1,Lima,paid,4,30
+5,Lima,paid,2,65
+6,Seoul,paid,3,17
+7,Rome,pending,100,1
